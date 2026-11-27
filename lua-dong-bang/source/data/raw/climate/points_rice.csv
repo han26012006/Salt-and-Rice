@@ -1,0 +1,53 @@
+province,version,point_id,lat,lon,note
+Long An,centroid,Long An-C,10.54,106.41,centroid
+Long An,paddy,Long An-P1,10.78,105.94,Moc Hoa
+Long An,paddy,Long An-P2,10.6,106.06,Tan Thanh
+Long An,paddy,Long An-P3,10.6,106.17,Thu Thua
+Tien Giang,centroid,Tien Giang-C,10.36,106.36,centroid
+Tien Giang,paddy,Tien Giang-P1,10.41,106.12,Cai Lay
+Tien Giang,paddy,Tien Giang-P2,10.34,105.94,Cai Be
+Tien Giang,paddy,Tien Giang-P3,10.5,106.2,Tan Phuoc
+Ben Tre,centroid,Ben Tre-C,10.24,106.38,centroid
+Ben Tre,paddy,Ben Tre-P1,10.04,106.6,Ba Tri
+Ben Tre,paddy,Ben Tre-P2,10.17,106.5,Giong Trom
+Ben Tre,paddy,Ben Tre-P3,9.93,106.52,Thanh Phu
+Vinh Long,centroid,Vinh Long-C,10.25,105.97,centroid
+Vinh Long,paddy,Vinh Long-P1,10.05,105.99,Tam Binh
+Vinh Long,paddy,Vinh Long-P2,10.12,105.77,Binh Tan
+Vinh Long,paddy,Vinh Long-P3,9.97,105.92,Tra On
+Tra Vinh,centroid,Tra Vinh-C,9.93,106.34,centroid
+Tra Vinh,paddy,Tra Vinh-P1,9.8,106.45,Cau Ngang
+Tra Vinh,paddy,Tra Vinh-P2,9.7,106.28,Tra Cu
+Tra Vinh,paddy,Tra Vinh-P3,9.82,106.23,Tieu Can
+Dong Thap,centroid,Dong Thap-C,10.46,105.63,centroid
+Dong Thap,paddy,Dong Thap-P1,10.53,105.84,Thap Muoi
+Dong Thap,paddy,Dong Thap-P2,10.62,105.5,Thanh Binh
+Dong Thap,paddy,Dong Thap-P3,10.35,105.52,Lap Vo
+An Giang,centroid,An Giang-C,10.37,105.43,centroid
+An Giang,paddy,An Giang-P1,10.28,105.25,Thoai Son
+An Giang,paddy,An Giang-P2,10.57,105.23,Chau Phu
+An Giang,paddy,An Giang-P3,10.41,105.0,Tri Ton
+Kien Giang,centroid,Kien Giang-C,10.01,105.08,centroid
+Kien Giang,paddy,Kien Giang-P1,9.9,105.32,Giong Rieng
+Kien Giang,paddy,Kien Giang-P2,9.73,105.28,Go Quao
+Kien Giang,paddy,Kien Giang-P3,10.11,105.29,Tan Hiep
+Can Tho,centroid,Can Tho-C,10.03,105.78,centroid
+Can Tho,paddy,Can Tho-P1,10.05,105.58,Thoi Lai
+Can Tho,paddy,Can Tho-P2,10.1,105.43,Co Do
+Can Tho,paddy,Can Tho-P3,10.17,105.4,Vinh Thanh
+Hau Giang,centroid,Hau Giang-C,9.78,105.47,centroid
+Hau Giang,paddy,Hau Giang-P1,9.68,105.57,Long My
+Hau Giang,paddy,Hau Giang-P2,9.8,105.57,Vi Thuy
+Hau Giang,paddy,Hau Giang-P3,9.78,105.83,Phung Hiep
+Soc Trang,centroid,Soc Trang-C,9.6,105.97,centroid
+Soc Trang,paddy,Soc Trang-P1,9.56,105.99,My Xuyen
+Soc Trang,paddy,Soc Trang-P2,9.5,105.72,Thanh Tri
+Soc Trang,paddy,Soc Trang-P3,9.79,105.99,Ke Sach
+Bac Lieu,centroid,Bac Lieu-C,9.29,105.72,centroid
+Bac Lieu,paddy,Bac Lieu-P1,9.51,105.4,Hong Dan
+Bac Lieu,paddy,Bac Lieu-P2,9.43,105.43,Phuoc Long
+Bac Lieu,paddy,Bac Lieu-P3,9.24,105.44,Gia Rai
+Ca Mau,centroid,Ca Mau-C,9.18,105.15,centroid
+Ca Mau,paddy,Ca Mau-P1,9.35,105.08,Thoi Binh
+Ca Mau,paddy,Ca Mau-P2,9.1,104.98,Tran Van Thoi
+Ca Mau,paddy,Ca Mau-P3,8.95,105.02,Cai Nuoc

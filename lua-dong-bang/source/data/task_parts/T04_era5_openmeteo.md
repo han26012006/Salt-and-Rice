@@ -1,0 +1,11 @@
+# Data card: ERA5 qua Open-Meteo Historical API
+- Nguon: Open-Meteo Historical Weather API (https://open-meteo.com/en/docs/historical-weather-api); du lieu goc ERA5 (ECMWF/Copernicus C3S). Model dung: `era5`.
+- Bien: precipitation_sum (mm/ngay), temperature_2m_max, temperature_2m_mean (C), et0_fao_evapotranspiration (mm/ngay). Mui gio Asia/Bangkok.
+- Do phan giai: ERA5 ~25 km (ERA5-Land ~9 km); khong phai tram do truc tiep.
+- Thoi gian: 1981-01-01 den 2025-12-31. Truy cap/ chay: 2026-11-16 00:40.
+- Diem lay mau: centroid tinh + 3 diem dai dien vung lua (points_rice.csv); phien ban `paddy` = trung binh cac diem. [CAN KIEM TRA toa do diem lua]
+- Xu ly: ngay -> thang (tong mua, tong ET0, TB nhiet, so ngay Tmax>=35C tinh tung diem roi lay TB); thang thieu >10% ngay -> NaN; vu theo cua so thang (SEASONS trong script); chuan 1991-2020, kiem do nhay 1981-2010.
+- Gioi han: luoi tho lam min cuc tri (mua lon, nong cuc bo); ET0 la tinh toan tu tai phan tich, khong do truc tiep; vung ven bien co the lan o bien.
+- Giay phep/ghi nguon: theo dieu khoan Open-Meteo (CC BY 4.0, dung phi thuong mai co gioi han goi/ngay) va Copernicus. [KIEM LAI dieu khoan truoc khi nop]
+- Ghi chu: Open-Meteo snap toa do ve luoi 0.25 do, 52 diem con 34 o doc lap; nhieu diem paddy cung o voi centroid. Kien Giang centroid bi day ve (9.75, 105.0) do mat na dat/bien. Diem An Giang Tri Ton nam trong o co do cao ~401 m. ERA5 ~25 km, khong phai tram do.
+- Cua so vu MUA (T6-T12) la gia dinh cua nguoi lam, can xac nhan voi T02/T08.

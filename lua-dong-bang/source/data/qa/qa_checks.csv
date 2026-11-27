@@ -1,0 +1,31 @@
+check,severity,passed,detail
+master grain 13 × 3 × 31,error,True,1209
+master key unique,error,True,
+climate_season key unique,error,True,
+enso_discharge key unique,error,True,
+event_panel key unique,error,True,
+yield within 0–10 t/ha,error,True,"{'min': 0.04, 'max': 7.82}"
+no province row with reported yield outside production/area rounding range,error,True,
+area and production positive when present,error,True,
+seasons sum to Cả năm within 1% (T03 check),error,True,
+13 provinces sum to ĐBSCL row within 0.5% (T03 check),error,True,
+every master row has climate,error,True,0
+every master row has ONI,error,True,
+discharge present from 1997,error,True,
+SPEI-3 standardised in 1991–2020,error,True,"mean 0.01, sd 0.98"
+dry-season discharge anomaly negative in 2016 and 2020 (signal direction),error,True,
+event provinces are the 13 old provinces,error,True,
+events cite registered sources,error,True,
+price rows unique per shop × week × rice type,error,True,
+"retail prices within 8,000–60,000 VND/kg",error,True,"13,000–40,000"
+≥ 4 shops in TP.HCM with all 4 weeks priced (brief §2.3),warning,True,4 shops
+price rows backed by a book or confirmation photo,warning,False,26 of 132 rows; the rest are seller-reported (allowed by the T08 instruction)
+"≥ 10 interviewees (brief §2.3; team decision 24/11: count people, disclose the group session)",warning,True,10 respondents in 7 records; the farmer records are consolidated notes of one group conversation
+consent recorded for every interview,warning,True,0 without recorded consent
+at least one interviewee agreed to a verification call (brief §2.3 spot-check),warning,False,0 of 7 records
+no interview without answers,error,True,
+yield anomaly available for most rows with data,error,True,1014 of 1045
+T05: observation ids follow O###,warning,False,['x']
+T05: primary rice_damage_ha is not an early-season snapshot,warning,False,"6 rows: 2005_Bến Tre_drought, 2016_Bạc Liêu_drought, 2016_Bến Tre_drought, 2016_Cà Mau_drought, 2016_Kiên Giang_drought, 2016_Trà Vinh_drought"
+T04: discharge anomaly baseline covers 1991–2020,warning,False,24 years (GloFAS starts 1997)
+GSO: no season reclassification between Mùa and HT+TĐ,warning,False,"{'Bạc Liêu': 2015, 'Trà Vinh': 2015}"

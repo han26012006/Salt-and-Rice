@@ -1,0 +1,19 @@
+id,dataset,check,scope,result,status
+A01,GSO rice (13 tables),"Independent re-parse of every raw JSON-stat cell vs gso_rice_long.csv (area, yield, production)","5,580 values",0 mismatches,pass
+A02,GSO raw files,Re-download of all 17 PX-Web tables on the morning of 17/11/2026 (UTC+7); SHA-256 vs files in data/raw,17 files,17/17 byte-identical,pass
+A03,GSO socio-economic,"Independent re-parse of V14.28, V14.47, V02.03-07, V02.01 vs socio_context.csv; derived shares recomputed","1,893 values",0 mismatches; shares exact,pass
+A04,FAOSTAT,Raw bulk subset vs faostat_rice_long.csv (value and flag),"1,536 values",0 mismatches,pass
+A05,GSO vs published figures,"2024 national rice: GSO release 06/01/2025 (7.13 Mha, 60.9 qt/ha, 43.46 Mt) vs PX-Web (7.127 Mha, 6.097 t/ha, 43.45 Mt); 2024 ĐBSCL winter-spring: +77.6 kt vs PX-Web +77.4 kt",2 releases,within 0.05% (national); within 0.2 kt (ĐX change),pass
+A06,GSO revisions,"GSO report Q2/2016: ĐBSCL ĐX 2016 'nearly 10 Mt, −1.1 Mt' vs PX-Web 10.23 Mt, −1.30 Mt",1 release,preliminary figures later revised; PX-Web edition used,info
+A07,GSO season definitions,Search for structural breaks between Mùa and HT+TĐ (brief §2.4 trap),13 provinces × 31 years,"2 reclassifications: Trà Vinh 2015 (86,600 ha), Bạc Liêu 2015 (45,800 ha); handled with level-shift trends and flag_season_reclass",fixed
+A08,Open-Meteo ERA5,"Live API (centroids of Trà Vinh, An Giang, Cà Mau, 2016–2020) aggregated to months vs climate_monthly.csv",900 values (180 province-months × 5 variables),0 differences,pass
+A09,NOAA ONI,Live oni.ascii.txt vs oni.csv,921 values,0 differences,pass
+A10,GloFAS discharge,"Live Flood API (Kratie, Tân Châu, 1997–2025) dry-season mean, days, minimum vs discharge_dry.csv; anomalies recomputed",58 station-years × 3,"0 differences; anomaly baseline is 1997–2020 (24 yrs), not 1991–2020",pass (with note)
+A11,SPEI-3,T04 implementation vs reference package spei (log-logistic) per province,"13 provinces, 358–493 months each",r = 0.991–0.995; median |diff| 0.06–0.11 (package fitted on full record),pass
+A12,Climate baselines,"1991–2020 vs 1981–2010 anomalies (centroid, all seasons)","5,720 rows","r ≥ 0.990; mean shift −1.0 pp rain, −0.22 °C Tmax",pass
+A13,T05 internal consistency,"26 rules: ids, sources, observation links, values, provinces, years, impact groups, verification counts","106 events, 73 observations, 34 sources",0 rule failures; 1 malformed id ('x'); 59 rows with a second source counted as one stream,warning
+A14,T05 vs cited sources,"UNDP 2016 (S10): Cà Mau 40.6%, Bến Tre 30.6% found in text; province hectares not in S10 (they come from S09, an early-season snapshot dated 07/03/2016)",2 of 10 shares; 5 hectare values traced,shares confirmed; 2016 hectares are snapshots stored as primary,warning
+A15,T05 vs independent source,2020: MARD Cultivation Dept via Viet Nam News 22/06/2020 (ĐX 2019–20 damage) vs S16 values,6 provinces,"Sóc Trăng 4,099 vs 4,100; Kiên Giang 1,598 vs 1,600 (match); Trà Vinh, Tiền Giang, Long An, Cà Mau larger in S16 (all-season 2019–20 synthesis vs ĐX only)",warning
+A16,Cross-source triangulation,Spearman: UNDP/CCNDPC 2016 damage share vs GSO ĐX 2016 yield anomaly,9 provinces,rho = −0.92 (p = 0.001): independent sources agree,pass
+A17,DEM,T04 Copernicus medians (1.5–3.6 m) vs Minderhoud et al. 2019 (delta mean ~0.8 m vs ~2.6 m in earlier global DEMs),13 provinces,absolute low-lying shares not reliable; use ranks or a corrected DEM,warning
+A18,Adaptive-capacity indicators,Province-level agricultural employment share searched in PX-Web (V02.08–V02.60),53 tables,not published by province; proxy = agri_income_share (V14.28),gap (documented)

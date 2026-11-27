@@ -1,0 +1,138 @@
+{
+ "retrieved_utc": "2026-11-17T01:10:05.750Z",
+ "host": "https://pxweb.nso.gov.vn",
+ "database": "Nông nghiệp, lâm nghiệp và thủy sản",
+ "region_filter": "by label: CẢ NƯỚC, Đồng bằng sông Cửu Long, 13 old ĐBSCL provinces; all years; V06.12 has no province dimension (all values kept)",
+ "tables": [
+  {
+   "table": "V06.12",
+   "file": "V06.12.json",
+   "http": 200,
+   "bytes_server": 7060,
+   "bytes_utf8": 7060,
+   "sha256_utf8": "8fbe213308ba7de7c6c9a44390a1b9906ff5752ee8feac91c0fb05ca06c32942",
+   "sha_ok": true,
+   "footnote_view": "Diện tích gieo trồng và sản lượng lúa cả năm phân theo mùa vụ chia theo Giá trị và Chỉ số phát triển, Năm và Vụ mùa Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.12"
+  },
+  {
+   "table": "V06.13",
+   "file": "V06.13.json",
+   "http": 200,
+   "bytes_server": 4384,
+   "bytes_utf8": 4384,
+   "sha256_utf8": "fc27dac61a353d1bb139f329d889ad2a9c2919cfad3d6bee2d0faaa0c415bd5d",
+   "sha_ok": true,
+   "footnote_view": "Diện tích gieo trồng lúa cả năm phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.13"
+  },
+  {
+   "table": "V06.14",
+   "file": "V06.14.json",
+   "http": 200,
+   "bytes_server": 4806,
+   "bytes_utf8": 4806,
+   "sha256_utf8": "3554eb93fbbbae823f2d32f914771279007e2bc7419ea0adaf08de7ba1485c95",
+   "sha_ok": true,
+   "footnote_view": "Năng suất gieo trồng lúa cả năm phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Tạ/ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.14"
+  },
+  {
+   "table": "V06.15",
+   "file": "V06.15.json",
+   "http": 200,
+   "bytes_server": 4733,
+   "bytes_utf8": 4733,
+   "sha256_utf8": "2b5d18e586066fe4a4c364a09886c9c2bbcb1104a28044e503d870d98070f1eb",
+   "sha_ok": true,
+   "footnote_view": "Sản lượng lúa cả năm phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn tấn Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.15"
+  },
+  {
+   "table": "V06.16",
+   "file": "V06.16.json",
+   "http": 200,
+   "bytes_server": 4222,
+   "bytes_utf8": 4222,
+   "sha256_utf8": "1a221be44f811fc5f42d3b233aba7b38fefed782bfcf50b5494974b9ed83bbc3",
+   "sha_ok": true,
+   "footnote_view": "Diện tích gieo trồng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.16"
+  },
+  {
+   "table": "V06.17",
+   "file": "V06.17.json",
+   "http": 200,
+   "bytes_server": 4213,
+   "bytes_utf8": 4213,
+   "sha256_utf8": "cf0c095d3d4fd60e61f77b4b08dff6f623058962f02114bb1ed87b37623a108b",
+   "sha_ok": true,
+   "footnote_view": "Năng suất gieo trồng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Tạ/ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.17"
+  },
+  {
+   "table": "V06.18",
+   "file": "V06.18.json",
+   "http": 200,
+   "bytes_server": 4600,
+   "bytes_utf8": 4600,
+   "sha256_utf8": "5ee671b82496c8c3b00133aa74e34a3435054b247fb1af0121b943ff744cd4c0",
+   "sha_ok": true,
+   "footnote_view": "Sản lượng lúa đông xuân phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn tấn Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.18"
+  },
+  {
+   "table": "V06.19",
+   "file": "V06.19.json",
+   "http": 200,
+   "bytes_server": 8759,
+   "bytes_utf8": 8759,
+   "sha256_utf8": "634ebfc241aee1c42d49144593cf792c0fd453b93438a6cc22bd22741d08d046",
+   "sha_ok": true,
+   "footnote_view": "Diện tích gieo trồng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.19"
+  },
+  {
+   "table": "V06.20",
+   "file": "V06.20.json",
+   "http": 200,
+   "bytes_server": 9000,
+   "bytes_utf8": 9000,
+   "sha256_utf8": "97abd835074c937afec0c20af2c31625ba36c2e6ff2e3cbc5f45b5a9b9e67fb1",
+   "sha_ok": true,
+   "footnote_view": "Năng suất gieo trồng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Tạ/ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.20"
+  },
+  {
+   "table": "V06.21",
+   "file": "V06.21.json",
+   "http": 200,
+   "bytes_server": 9496,
+   "bytes_utf8": 9496,
+   "sha256_utf8": "0958288e223c437f73cea5293fc56eb703f0d0a1b1e085856bf15f67b04f305a",
+   "sha_ok": true,
+   "footnote_view": "Sản lượng lúa hè thu và thu đông phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn tấn Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.21"
+  },
+  {
+   "table": "V06.22",
+   "file": "V06.22.json",
+   "http": 200,
+   "bytes_server": 5189,
+   "bytes_utf8": 5189,
+   "sha256_utf8": "8f94557ae670cbd30ab9608725fab4298895735df4917a45548e94e49855a33a",
+   "sha_ok": true,
+   "footnote_view": "Diện tích gieo trồng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.22"
+  },
+  {
+   "table": "V06.23",
+   "file": "V06.23.json",
+   "http": 200,
+   "bytes_server": 5591,
+   "bytes_utf8": 5591,
+   "sha256_utf8": "9fd9e10626690ad3525f21880001742567d89f72687fe497b506803cbf9b6ddd",
+   "sha_ok": true,
+   "footnote_view": "Năng suất gieo trồng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Tạ/ha Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.23"
+  },
+  {
+   "table": "V06.24",
+   "file": "V06.24.json",
+   "http": 200,
+   "bytes_server": 5404,
+   "bytes_utf8": 5404,
+   "sha256_utf8": "d85f103135a351c7b89f16cffd62c0c5423da5e7126ff5fd956545abdf44d13c",
+   "sha_ok": true,
+   "footnote_view": "Sản lượng lúa mùa phân theo địa phương chia theo Tỉnh, thành phố và Năm Chú thích - Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. - Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Điện Biên, tỉnh Đắk Lắk bao gồm cả tỉnh Đắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Thông tin Thống kê chính thức Không Đơn vị tính Nghìn tấn Cập nhật lần cuối 13/08/2026 Ngày tạo 13/08/2026 Bản quyền Không Ma trận V06.24"
+  }
+ ]
+}

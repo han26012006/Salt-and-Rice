@@ -1,0 +1,83 @@
+segment_id,interview_id,instrument,question_key,answer_text
+INT01-01,INT01,form_T07,role,Bán gạo
+INT01-02,INT01,form_T07,province,Cà Mau
+INT01-03,INT01,form_T07,experience,11–20 năm
+INT01-04,INT01,form_T07,climate_changes,"Không quá quan tâm tới thời tiết , chỉ quan tâm tới thời vụ nhiều để điều chỉnh giá bán"
+INT01-05,INT01,form_T07,climate_risks,"Hạn hán / thiếu nước, Xâm nhập mặn, Mưa thất thường"
+INT01-06,INT01,form_T07,severe_event,"Năm 2022 - 2023, Cô kêu không nhớ quá rõ nhưng đại khái thời gian đó khó bán nên phải điều chỉnh giá bán, phải giữ hàng nhiều và tìm những chỗ bán gạo khác do Việt Nam thời gian đó xuất khẩu nhiều gạo nên giá lên cao"
+INT01-07,INT01,form_T07,event_year,2022-2023
+INT01-08,INT01,form_T07,event_season,Không rõ / không áp dụng
+INT01-09,INT01,form_T07,impacts,"Thu nhập giảm, Giá mua / bán thay đổi"
+INT01-10,INT01,form_T07,impact_example,"Thời điểm đó, thu nhập giảm tương đối nhiều , tầm gần 1 nửa"
+INT01-11,INT01,form_T07,responses,"Tìm nguồn hàng khác, Điều chỉnh hoạt động kinh doanh"
+INT01-12,INT01,form_T07,response_experience,"Cô chỉ kêu là thời gian đó cần điều chỉnh giá bán, phải giữ hàng nhiều và tìm những chỗ bán gạo khác. Hiện tại cô không gặp khó khăn quá nhiều"
+INT01-13,INT01,form_T07,information_sources,"Truyền hình / đài phát thanh, Thương lái / đối tác"
+INT01-14,INT01,form_T07,warning_timeliness,Đôi khi quá muộn
+INT01-15,INT01,form_T07,warning_needs,Muốn biết giá gạo sắp tới sẽ thay đổi như thế nào để có thể đưa ra quyết định điều chỉnh hay tìm mối khác. Thường nhận tin qua người đưa gạo để bán
+INT01-16,INT01,form_T07,salt_tolerant_awareness,Đã nghe nhưng chưa sử dụng
+INT01-17,INT01,form_T07,variety_barriers,"Lo năng suất thấp, Lo khó bán / giá bán thấp"
+INT01-18,INT01,form_T07,recommendations,Thông báo đúng thời gian và thời tiết thay đổi ra sao
+INT01-19,INT01,form_T07,additional_comments,Không
+INT01-20,INT01,form_T07,interviewer_notes,Cô là người bán gạo khá lâu nhưng đại khái chỉ làm ở việc bán gạo và nhập gạo để bán thôi
+INT03-01,INT03,form_T07,role,Bán gạo
+INT03-02,INT03,form_T07,province,Cà Mau
+INT03-03,INT03,form_T07,experience,5–10 năm
+INT03-04,INT03,form_T07,climate_changes,"Mấy năm gần đây cô thấy thời tiết thất thường hơn, nhất là những đợt nắng nóng, hạn mặn. Cô không trực tiếp trồng lúa nhưng nghe bên cung cấp nói có những đợt lúa thu hoạch ít hơn, nguồn hàng về không đều. Có lúc giá nhập tăng nên bên tui cũng phải điều chỉnh giá bán."
+INT03-05,INT03,form_T07,climate_risks,"Hạn hán / thiếu nước, Xâm nhập mặn, Mưa thất thường"
+INT03-06,INT03,form_T07,severe_event,"Cô nhớ khoảng năm 2020, lúc đó có đợt hạn mặn khá nghiêm trọng. Bên cung cấp có báo tình hình sản xuất khó khăn, giá gạo nhập về cũng có biến động. Tuy nhiên, giá còn phụ thuộc vào nhiều yếu tố khác nên cô không chắc hoàn toàn do hạn mặn."
+INT03-07,INT03,form_T07,event_year,2020
+INT03-08,INT03,form_T07,event_season,Không rõ / không áp dụng
+INT03-09,INT03,form_T07,impacts,"Thu nhập giảm, Giá mua / bán thay đổi"
+INT03-10,INT03,form_T07,impact_example,Có những đợt giá gạo nhập tăng nhưng cô không thể tăng giá bán ngay vì sợ mất khách quen. Thành ra lợi nhuận trên mỗi ký gạo thấp hơn trước. Cô cũng phải cân nhắc lượng hàng nhập về để tránh tồn kho khi giá thay đổi.
+INT03-11,INT03,form_T07,responses,"Tìm nguồn hàng khác, Điều chỉnh hoạt động kinh doanh"
+INT03-12,INT03,form_T07,response_experience,"Theo cô thì tìm thêm nguồn cung cấp gạo là hiệu quả nhất. Khi một bên tăng giá hoặc thiếu hàng, mình còn có thể lấy từ chỗ khác để bán cho khách. Nhưng khó nhất là tìm được nguồn hàng vừa có giá ổn định vừa đảm bảo chất lượng. Nhiều lúc giá nhập tăng mà mình không dám tăng giá bán nhiều vì sợ khách chuyển sang chỗ khác."
+INT03-13,INT03,form_T07,information_sources,"Truyền hình / đài phát thanh, Zalo / Facebook, Thương lái / đối tác"
+INT03-14,INT03,form_T07,warning_timeliness,Đôi khi quá muộn
+INT03-15,INT03,form_T07,warning_needs,"cô muốn biết trước khu vực nào sắp bị hạn mặn, tình hình có nghiêm trọng không và có khả năng ảnh hưởng đến nguồn cung gạo hay không. Nếu có dự báo sớm khoảng 1–2 tuần thì tốt, để cô chủ động liên hệ bên cung cấp và tính toán lượng hàng nhập. Cô thấy gửi thông báo qua Zalo là tiện nhất vì ngày nào cũng dùng, thông tin ngắn gọn, dễ hiểu là được."
+INT03-16,INT03,form_T07,salt_tolerant_awareness,Đã nghe nhưng chưa sử dụng
+INT03-17,INT03,form_T07,variety_barriers,"Lo năng suất thấp, Lo khó bán / giá bán thấp, Thiếu thông tin về giống, Chưa tin vào hiệu quả"
+INT03-18,INT03,form_T07,recommendations,"Theo cô thì quan trọng nhất là giúp bà con biết trước tình hình hạn mặn để chủ động sản xuất. Nếu có giống lúa chịu mặn thì cũng cần đảm bảo năng suất và chất lượng gạo, vì người trồng còn phải tính xem bán có được giá không. Bên cạnh đó, nên có đầu ra ổn định để bà con yên tâm chuyển đổi giống. Chứ trồng được mà thương lái không mua hoặc mua giá thấp thì cũng khó."
+INT03-19,INT03,form_T07,additional_comments,không
+INT03-20,INT03,form_T07,interviewer_notes,"Người được phỏng vấn chủ yếu nhập gạo từ các tỉnh lân cận và không trực tiếp tham gia sản xuất lúa. Người này có biết đến tình hình hạn hán, xâm nhập mặn qua tin tức và các đối tác cung cấp, nhưng không thường xuyên theo dõi chuyên sâu. Mối quan tâm chính là giá nhập, chất lượng gạo và sự ổn định của nguồn hàng. Khi thời tiết ảnh hưởng đến nguồn cung hoặc giá gạo, người bán sẽ chủ động tìm nguồn hàng thay thế và điều chỉnh hoạt động kinh doanh. Người được phỏng vấn cũng cho rằng thông tin cảnh báo sớm qua Zalo sẽ hữu ích nếu giúp họ chuẩn bị kế hoạch nhập hàng."
+INT04-01,INT04,form_T07,role,Bán gạo
+INT04-02,INT04,form_T07,province,Đồng Tháp
+INT04-03,INT04,form_T07,experience,11–20 năm
+INT04-04,INT04,form_T07,climate_changes,"Nhớ rõ nhất khoảng năm 2023, giá gạo có lúc tăng khá nhanh, mối báo giá lên liên tục; có đợt vừa nhập một bao xong vài ngày sau giá lại khác."
+INT04-05,INT04,form_T07,climate_risks,Xâm nhập mặn
+INT04-06,INT04,form_T07,severe_event,"Hạn mặn, mất mùa thì cô không ở vùng trồng nên không biết chính xác mùa nào ảnh hưởng nặng, chỉ nghe mối nói nguồn hàng về không đều, giá đầu vào đổi."
+INT04-07,INT04,form_T07,event_year,2023
+INT04-08,INT04,form_T07,event_season,Không rõ / không áp dụng
+INT04-09,INT04,form_T07,impacts,"Mất mùa / thiệt hại diện tích, Giá mua / bán thay đổi"
+INT04-10,INT04,form_T07,responses,Điều chỉnh hoạt động kinh doanh
+INT04-11,INT04,form_T07,response_experience,"Cửa hàng nhỏ không có vốn ôm hàng; khi giá tăng thì nhập vừa đủ bán, sợ giá quay đầu thì lỗ. Giữ vài loại gạo bình dân cho khách chọn, có khách chuyển sang loại mềm tiền hơn khi giá tăng. Với khách quen cố giữ giá ngày nào hay ngày đó."
+INT04-12,INT04,form_T07,information_sources,"Truyền hình / đài phát thanh, Zalo / Facebook, Thương lái / đối tác"
+INT04-13,INT04,form_T07,warning_timeliness,Thường quá muộn
+INT04-14,INT04,form_T07,warning_needs,"Thông tin vụ mùa, vụ lúa gần đây ra sao. Qua báo đài hay Facebook để dễ thấy"
+INT04-15,INT04,form_T07,salt_tolerant_awareness,Đã nghe nhưng chưa sử dụng
+INT04-16,INT04,form_T07,variety_barriers,Khác
+INT04-17,INT04,form_T07,recommendations,Không biết
+INT04-18,INT04,form_T07,additional_comments,"Người bán nhỏ bị ảnh hưởng khá nhiều nhưng ít có thông tin để chuẩn bị trước. Mong có thông tin dễ hiểu, cập nhật sớm về tình hình mùa vụ và giá cả để người bán tính toán, vì nhiều khi giá lên rồi mới biết thì khó xoay xở."
+INT04-19,INT04,form_T07,interviewer_notes,"Tùy mức tăng: tăng ít thì giữ giá thêm vài ngày, có khi gần một tuần; tăng liên tục thì phải điều chỉnh sớm hơn. Còn phụ thuộc hàng cũ trong kho: hàng nhập giá cũ vẫn bán giá cũ một thời gian, khi nhập lô mới giá cao hơn thì tính lại."
+INT05-01,INT05,seller_6q,a_source_experience,Nhập từ kho Long An. Bán gạo được 10 tháng.
+INT05-02,INT05,seller_6q,b_hard_years,"T6-10 mưa nên chất lượng kém hơn 1 xíu, chưa thấy tình trạng không nhập được hàng do thời tiết, có thể bên nhà phân phối và trồng lúa đã kiểm soát được chất lượng và ứng phó được thời tiết, đảm bảo chất lượng và năng suất."
+INT02-01,INT02,seller_6q,a_source_experience,"ST nhập từ Sóc Trăng, thơm nhập từ Đồng Tháp. Bán gạo được 5 năm."
+INT02-02,INT02,seller_6q,b_hard_years,T6-T7 2023 đứt hàng (phân chia ra tùy nhà phân phối) do xuất khẩu nhiều chứ không phải do khí hậu thời tiết.
+INT06-01,INT06,stakeholder_kit_12q,q01_role,"Đang ở tỉnh Bến Tre, huyện Ba Tri, gắn bó cây lúa 30 năm."
+INT06-02,INT06,stakeholder_kit_12q,q02_seasons,"Phụ trách cả 3 vụ trong năm, đầu tháng 4 cuối tháng 7, đầu tháng 8 cuối tháng 11, cuối vụ đầu tháng 3 (AL)."
+INT06-03,INT06,stakeholder_kit_12q,q03_worst_years,"Năm hạn mặn nặng nhất cuối 2018 đầu năm 2019, bỏ vụ, không thu hoạch."
+INT06-04,INT06,stakeholder_kit_12q,q04_damage,"Năm đó thiệt hại nặng, bỏ vụ, không xuống giống."
+INT06-05,INT06,stakeholder_kit_12q,q05_response,Nông dân hợp tác xã Ba Tri đổi lại làm 2 vụ.
+INT06-06,INT06,stakeholder_kit_12q,q06_pilot_basis,Phải chọn giống lúa chịu mặn để tiếp tục sản xuất.
+INT06-07,INT06,stakeholder_kit_12q,q07_trusted_data,Bản tin của tỉnh dự báo hạn mặn.
+INT06-08,INT06,stakeholder_kit_12q,q08_ranking_use,"Khi hạn mặn, tỉnh giúp hỗ trợ nông dân thiệt hại."
+INT06-09,INT06,stakeholder_kit_12q,q09_warning_channel,Tivi của khuyến nông Bến Tre báo hạn mặn.
+INT06-10,INT06,stakeholder_kit_12q,q10_message,Thông tin khuyến nông huyện Ba Tri gửi thông báo cho nông lịch xuống giống.
+INT06-11,INT06,stakeholder_kit_12q,q11_price,"Năm hạn mặn giá lúa bán rất tệ, thương lái không mua, có số không có lúa bán."
+INT06-12,INT06,stakeholder_kit_12q,q12_other,Không có bổ sung thêm gì hết.
+INT07-01,INT07,stakeholder_kit_12q,q01_role,"Nông dân, ở An Giang, gắn với cây lúa 30 năm."
+INT07-02,INT07,stakeholder_kit_12q,q02_seasons,"Lúc trước (không rõ năm) làm 2 vụ, hiện giờ làm 3 vụ; tùy nước rút chậm hay sớm, thường vào T10-T11."
+INT07-03,INT07,stakeholder_kit_12q,q03_worst_years,"Ở An Giang là nước ngọt nên không bị mặn, có bị hạn thôi, thường là hạn vào T3-T4."
+INT07-04,INT07,stakeholder_kit_12q,q04_damage,"Những lúc bị hạn thì không bị sao do ruộng bao đê cẩn thận, với nông dân có chạy nước thêm, sản lượng có lên xuống nhưng không đáng kể."
+INT07-05,INT07,stakeholder_kit_12q,q05_response,Người dân ứng phó hạn bằng cách chạy thêm nước.
+INT07-06,INT07,stakeholder_kit_12q,q09_warning_channel,"Nông dân nghe cảnh báo thời tiết, thông tin qua đài phát thanh."
+INT07-07,INT07,stakeholder_kit_12q,q11_price,Thường thì giá gạo thay đổi theo nhiều dựa trên hợp đồng nước ngoài…

@@ -1,0 +1,54 @@
+{
+ "retrieved_utc": "2026-11-17T01:11:12.287Z",
+ "host": "https://pxweb.nso.gov.vn",
+ "tables": [
+  {
+   "db": "Y tế, văn hóa và MSDC",
+   "filename": "V14.28.json",
+   "http": 200,
+   "bytes": 7068,
+   "sha256_utf8": "6c91d1c3f4e5e7316b607decc4b784db145d50d32b4cb3dd1f1f957e1475a63e",
+   "footnote_view": "Thu nhập bình quân đầu người một tháng theo giá hiện hành phân theo nguồn thu và theo địa phương chia theo Địa phương, Năm và Nguồn thu Chú thích Không có chú thích Thông tin Thống kê chính thức Không Đơn vị tính Nghìn đồng Cập nhật lần cuối 26/08/2026 Ngày tạo 26/08/2026 Bản quyền Không Ma trận V14.28",
+   "refetched_utc": null,
+   "note": null,
+   "table": "V14.28",
+   "sha_ok": true
+  },
+  {
+   "db": "Y tế, văn hóa và MSDC",
+   "filename": "V14.47.json",
+   "http": 200,
+   "bytes": 2186,
+   "sha256_utf8": "96eedd7452f5e49b1b903ea319907cce42549b9afedbabcdad78d2d0f0210987",
+   "footnote_view": "Tỷ lệ hộ nghèo phân theo địa phương chia theo Địa phương và Năm Chú thích Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây.(*) Chuẩn nghèo của Chính phủ giai đoạn 2011-2015 tính theo thu nhập bình quân 1 người 1 tháng của hộ gia đình được cập nhật theo chỉ số giá tiêu dùng như sau: Năm 2010 là 400 nghìn đồng đối với khu vực nông thôn và 500 nghìn đồng đối với khu vực thành thị; tương tự, năm 2013 là 570 nghìn đồng và 710 nghìn đồng; năm 2014 là 605 nghìn đồng và 750 nghìn đồng; năm 2015 là 615 nghìn đồng và 760 nghìn đồng; năm 2016 là 630 nghìn đồng và 780 nghìn đồng. Thông tin Thống kê chính thức Không Đơn vị tính % Cập nhật lần cuối 21/08/2026 Ngày tạo 21/08/2026 Bản quyền Không Ma trận V14.47",
+   "refetched_utc": null,
+   "note": null,
+   "table": "V14.47",
+   "sha_ok": true
+  },
+  {
+   "db": "Dân số và lao động",
+   "filename": "V02.03-07.json",
+   "http": 200,
+   "bytes": 20785,
+   "sha256_utf8": "e124880a0600bdab98ff932fb8137d84078d8c60eefd4906b3d445e86335fcc7",
+   "footnote_view": "Dân số trung bình phân theo địa phương, giới tính và thành thị nông thôn chia theo Tỉnh, thành phố, Dân số trung bình và Năm Chú thích Ghi chú: Giai đoạn 1995 - 2003, số liệu của tỉnh Lai Châu bao gồm cả tỉnh Ðiện Biên, tỉnh Ðắk Lắk bao gồm cả tỉnh Ðắk Nông, thành phố Cần Thơ gồm cả tỉnh Hậu Giang. Từ năm 2008 tới nay, số liệu thành phố Hà Nội bao gồm cả tỉnh Hà Tây. Make this table available in your application Hide information POST the following JSON query to the URL below to access this table from your application. URL: JSON query: { \"query\": [ { \"code\": \"Tỉnh, thành phố\", \"selection\": { \"filter\": \"item\", \"values\": [ \"0\", \"58\", \"59\", \"60\", \"61\", \"62\", \"64\", \"65\", \"66\", \"67\", \"68\", \"69\", \"70\" ] } } ], \"response\": { \"format\": \"px\" } } More information Thông tin Thống kê chính thức Không Đơn vị tính Nghìn người Cập nhật lần cuối 20/08/2026 Ngày tạo 20/08/2026 Bản quyền Không Ma trận V02.03-07",
+   "refetched_utc": "2026-11-17T01:11:35.444Z",
+   "note": "refetched with matcher normalising U+00D0 to U+0110",
+   "table": "V02.03-07",
+   "sha_ok": true
+  },
+  {
+   "db": "Dân số và lao động",
+   "filename": "V02.01.json",
+   "http": 200,
+   "bytes": 8058,
+   "sha256_utf8": "ff148b549e40c3c38379735ce8fce9b9e2b410c0b6316dbb9ddfd2c77ce00f36",
+   "footnote_view": "Diện tích, dân số và mật độ dân số phân theo địa phương chia theo Địa phương, Năm và Chỉ tiêu Chú thích Diện tích tại thời điểm 31/12/2023 theo Quyết định số 3411/QĐ-BTNMT ngày 24 tháng 10 năm 2024 của Bộ trưởng Bộ Tài nguyên và Môi trường. Make this table available in your application Hide information POST the following JSON query to the URL below to access this table from your application. URL: JSON query: { \"query\": [ { \"code\": \"Địa phương\", \"selection\": { \"filter\": \"item\", \"values\": [ \"0\", \"56\", \"57\", \"58\", \"59\", \"60\", \"61\", \"62\", \"63\", \"64\", \"65\", \"66\", \"67\", \"68\", \"69\" ] } } ], \"response\": { \"format\": \"px\" } } More information Thông tin Thống kê chính thức Không Đơn vị tính Bản quyền Không Ma trận V02.01",
+   "refetched_utc": null,
+   "note": null,
+   "table": "V02.01",
+   "sha_ok": true
+  }
+ ]
+}

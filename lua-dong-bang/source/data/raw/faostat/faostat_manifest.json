@@ -1,0 +1,60 @@
+{
+ "source": "FAOSTAT bulk download, domain QCL (Production: Crops and livestock products), regional file Asia",
+ "retrieved_utc": "2026-11-17T01:13:13.107Z",
+ "zip_url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_Asia.zip",
+ "zip_sha256": "069fdc0f317a93daa11b20edd3abe45237d800ecf644554f6bfba31dd93fbc3c",
+ "zip_bytes": 4708076,
+ "last_modified": "Wed, 31 Dec 2025 11:33:35 GMT",
+ "zip_entries": [
+  {
+   "name": "Production_Crops_Livestock_E_AreaCodes.csv",
+   "method": 8,
+   "csize": 2661,
+   "usize": 5391,
+   "off": 0
+  },
+  {
+   "name": "Production_Crops_Livestock_E_Asia.csv",
+   "method": 8,
+   "csize": 2448894,
+   "usize": 18292905,
+   "off": 2733
+  },
+  {
+   "name": "Production_Crops_Livestock_E_Asia_NOFLAG.csv",
+   "method": 8,
+   "csize": 2250641,
+   "usize": 13250954,
+   "off": 2451694
+  },
+  {
+   "name": "Production_Crops_Livestock_E_Elements.csv",
+   "method": 8,
+   "csize": 190,
+   "usize": 404,
+   "off": 4702409
+  },
+  {
+   "name": "Production_Crops_Livestock_E_Flags.csv",
+   "method": 8,
+   "csize": 136,
+   "usize": 169,
+   "off": 4702670
+  },
+  {
+   "name": "Production_Crops_Livestock_E_ItemCodes.csv",
+   "method": 8,
+   "csize": 4372,
+   "usize": 10838,
+   "off": 4702874
+  }
+ ],
+ "subset_rule": "Item Code 27 (Rice, CPC 0113 = paddy); Area Code in {237,216,115,120,28,171,101,100,351}; all elements; rows copied verbatim from Production_Crops_Livestock_E_Asia.csv (decoded windows-1252, saved UTF-8)",
+ "csv_subset_sha256_utf8": "eabe3406a031ef43a2ac80acbfcb4d5f070bf2ad983822d991322ccc0838c155",
+ "total_lines_in_source_csv": 15414,
+ "item_code_row": [
+  "Item Code,CPC Code,Item",
+  "1127,'21117.01,Meat of camels; fresh or chilled",
+  "27,'0113,Rice"
+ ]
+}

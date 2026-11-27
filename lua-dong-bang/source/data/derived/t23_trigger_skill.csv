@@ -1,0 +1,6 @@
+trigger,alarms,hits,misses,false_alarms,correct_quiet,hit_rate,false_alarm_ratio,peirce,p_perm
+ONI ≥ 0.5 (El Niño),10,4,3,6,15,0.571,0.6,0.286,0.18
+ONI ≥ 1.0,6,2,5,4,17,0.286,0.667,0.095,0.476
+Aug–Nov rain ≤ −10%,4,2,5,2,19,0.286,0.5,0.19,0.258
+ONI ≥ 0.5 or rain ≤ −10%,11,4,3,7,14,0.571,0.636,0.238,0.247
+late: Kratie Jan–Apr ≤ −20%,10,4,3,6,15,0.571,0.6,0.286,0.178
